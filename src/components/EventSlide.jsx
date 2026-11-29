@@ -1,5 +1,16 @@
 import { motion } from "framer-motion";
 
+const namedThemeColors = {
+  terracotta: "#c66a4a",
+  yellow: "#f0c94f",
+  mustard: "#c99a17",
+  lilac: "#b78bc9",
+  midnight_navy: "#000C25",
+  deep_crimson: "#530711",
+  moss_green: "#3D5027",
+  velvet_purple: "#50354F",
+};
+
 export default function EventSlide({
   label,
   heading,
@@ -14,7 +25,15 @@ export default function EventSlide({
   qrAlt = "QR code",
   showDateIcon = true,
   showDescriptionDivider = false,
+  eventTheme,
+  eventThemeColor,
+  eventThemeColors = "",
 }) {
+  const themeColors = eventThemeColors
+    .split(",")
+    .map((color) => color.trim())
+    .filter(Boolean);
+
   return (
     <section
       className="event-slide"
@@ -63,7 +82,34 @@ export default function EventSlide({
               <span>{time}</span>
             </div>
           )}
+
+          {eventTheme && (
+            <div className="event-detail">
+              <span className="event-icon" style={{ color: eventThemeColor }}>✨︎</span>
+              <span style={{ color: eventThemeColor }}>{eventTheme}</span>
+            </div>
+          )}
         </div>
+
+        {themeColors.length > 0 && (
+          <div className="event-theme-colors">
+            <ul className="event-theme-color-list">
+              {themeColors.map((color) => (
+                <li
+                  className="event-theme-color-bubble"
+                  key={color}
+                  style={{
+                    backgroundColor:
+                      namedThemeColors[color.toLowerCase()] || color,
+                  }}
+                  aria-label={color}
+                >
+                  <span className="visually-hidden">{color}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         {mapsUrl && (
           <a
