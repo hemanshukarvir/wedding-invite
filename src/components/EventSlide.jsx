@@ -9,6 +9,14 @@ const namedThemeColors = {
   deep_crimson: "#530711",
   moss_green: "#3D5027",
   velvet_purple: "#50354F",
+  teal: "#006D6F",
+  emerald: "#005B4F",
+  peacock_blue: "#123B70",
+  antique_gold: "#C5A15B",
+  ivory: "#FFFFF0",
+  champagne: "#F7E7CE",
+  beige: "#D8C3A5",
+  rose: "#C9959B"
 };
 
 export default function EventSlide({

@@ -202,7 +202,8 @@ function App() {
             venue="The Sea Coast Farm & Cafe, Virar (W)"
             backgroundImage="/wedding_gif.gif"
             backgroundPosition="center center"
-            eventThemeColors=""
+            eventTheme="Morpankhi Vaibhav Hues"
+            eventThemeColors="Teal, Emerald, Peacock_Blue, Antique_Gold"
             mapsUrl="https://www.google.com/maps/search/?api=1&query=The+Sea+Coast+Farm+%26+Cafe+Virar"
           />
 
@@ -217,7 +218,8 @@ function App() {
             venue="Mumbai"
             backgroundImage="/reception_gif.gif"
             backgroundPosition="center center"
-            eventThemeColors=""
+            eventTheme="Soft Regal Hues"
+            eventThemeColors="Ivory, Champagne, Beige, Rose"
             mapsUrl="https://www.google.com/maps/search/?api=1&query=The+Sea+Coast+Farm+%26+Cafe+Virar"
           />
 

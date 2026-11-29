@@ -620,8 +620,8 @@ body {
 }
 
 .event-theme-color-bubble {
-  width: 10px;
-  height: 10px;
+  width: 15px;
+  height: 15px;
   border: 1px solid rgba(0, 0, 0, 0.15);
   border-radius: 50%;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
