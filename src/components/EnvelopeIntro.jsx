@@ -47,7 +47,13 @@ export default function EnvelopeIntro({ onComplete }) {
           <div className="envelope-flap"></div>
 
           <div className="envelope-body">
-            <div className="wax-seal">H ♥ S</div>
+            <div className="wax-seal">
+              <img
+                src="/Logo.png"
+                alt="Hemanshu and Sanskruti"
+                className="wax-seal-logo"
+              />
+            </div>
           </div>
         </div>
       </motion.div>

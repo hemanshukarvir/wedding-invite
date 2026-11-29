@@ -23,6 +23,7 @@ export default function HeroSlide() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
         >
+          
           <p className="hero-small-text">
             WITH THE DIVINE BLESSINGS OF OUR FAMILIES
           </p>
@@ -32,6 +33,8 @@ export default function HeroSlide() {
           <p className="hero-small-text">
             WE CORDIALLY INVITE YOU TO JOIN US IN CELEBRATING WEDDING OF
           </p>
+
+
         </motion.div>
 
 

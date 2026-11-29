@@ -71,6 +71,7 @@ body {
   border-top: 110px solid #b9925c;
 }
 
+
 .wax-seal {
   position: absolute;
   z-index: 3;
@@ -87,15 +88,30 @@ body {
   justify-content: center;
 
   background: #8b1e2d;
-  color: #f8dfaa;
-
-  font-family: "Cormorant Garamond", serif;
-  font-size: 15px;
 
   box-shadow:
     0 4px 8px rgba(0, 0, 0, 0.25),
     inset 0 0 0 3px rgba(255, 220, 150, 0.25);
+
+  overflow: hidden;
 }
+
+.wax-seal-logo {
+  position: absolute;
+
+  width: 130px;
+  height: 130px;
+
+  max-width: none;
+  object-fit: contain;
+
+  left: 55%;
+  top: 62%;
+  transform: translate(-50%, -50%);
+
+  display: block;
+}
+
 
 .tap-text {
   color: #6b4a18;
@@ -152,6 +168,7 @@ body {
 
   z-index: 0;
 }
+
 
 .hero-overlay {
   position: absolute;
@@ -223,7 +240,7 @@ body {
   align-items: center;
   justify-content: center;
 
-  padding: 30px 14px;
+  padding: 30px 14px; /* Changed from 30px to 10px */
 }
 
 
@@ -231,14 +248,14 @@ body {
   width: 100%;
   max-width: 390px;
 
-  padding: 28px 20px 30px;
+  padding: 28px 20px 30px;/* Changed from 30px to 10px */
 
   text-align: center;
 
   background: rgba(15, 8, 2, 0.30);
 
   backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  /*-webkit-backdrop-filter: blur(10px); */
 
   border-radius: 18px;
 
