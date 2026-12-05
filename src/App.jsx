@@ -169,7 +169,7 @@ function App() {
             backgroundImage="/Haldi_gif_new.gif"
             backgroundPosition="center bottom"
             eventTheme="Floral Haldi Hues"
-            eventThemeColors="Terracotta, Yellow, Mustard, Lilac"
+            eventThemeColors="Terracotta, Yellow, Lilac"
             mapsUrl="https://www.google.com/maps/search/?api=1&query=The+Sea+Coast+Farm+%26+Cafe+Virar"
           />
 
@@ -185,7 +185,7 @@ function App() {
             backgroundImage="/engagement_gif.gif"
             backgroundPosition="center center"
             eventTheme="Bollywood Romantic Hues"
-            eventThemeColors="midnight_navy, deep_Crimson, moss_Green, velvet_Purple"
+            eventThemeColors="midnight_navy, deep_Crimson, moss_Green"
             mapsUrl="https://www.google.com/maps/search/?api=1&query=The+Sea+Coast+Farm+%26+Cafe+Virar"
           />
 
@@ -203,7 +203,7 @@ function App() {
             backgroundImage="/wedding_gif.gif"
             backgroundPosition="center center"
             eventTheme="Morpankhi Vaibhav Hues"
-            eventThemeColors="Teal, Emerald, Peacock_Blue, Antique_Gold"
+            eventThemeColors="Teal, Peacock_Blue, Antique_Gold"
             mapsUrl="https://www.google.com/maps/search/?api=1&query=The+Sea+Coast+Farm+%26+Cafe+Virar"
           />
 
@@ -219,7 +219,7 @@ function App() {
             backgroundImage="/reception_gif.gif"
             backgroundPosition="center center"
             eventTheme="Soft Regal Hues"
-            eventThemeColors="Ivory, Champagne, Beige, Rose"
+            eventThemeColors="Champagne, Beige, Rose"
             mapsUrl="https://www.google.com/maps/search/?api=1&query=The+Sea+Coast+Farm+%26+Cafe+Virar"
           />
 

@@ -13,9 +13,9 @@ const namedThemeColors = {
   emerald: "#005B4F",
   peacock_blue: "#123B70",
   antique_gold: "#C5A15B",
-  ivory: "#FFFFF0",
-  champagne: "#F7E7CE",
-  beige: "#D8C3A5",
+  ivory: "#72725C",
+  champagne: "#433C2E",
+  beige: "#7A637A",
   rose: "#C9959B"
 };
 
