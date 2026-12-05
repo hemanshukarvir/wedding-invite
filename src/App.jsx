@@ -176,9 +176,9 @@ function App() {
 
           <EventSlide
             label="A NIGHT OF LOVE & CELEBRATION"
-            heading="Engagement & Cocktails"
+            heading="Rings & Cocktails"
             headingColor="#6b1e48"
-            description="An evening of love, laughter and cocktails, where every beat brings hearts together."
+            description="An evening of love, laughter and cocktails."
             date="20 February 2027"
             time="7:00 PM Onwards"
             venue="Mumbai"
