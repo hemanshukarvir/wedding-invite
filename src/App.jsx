@@ -155,7 +155,7 @@ function App() {
             backgroundImage="/mehendi_gif.gif"
             backgroundPosition="bottom center"
             eventThemeColors=""
-            mapsUrl="https://www.google.com/maps/search/?api=1&query=Mira+Road+Mumbai"
+            mapsUrl="https://maps.app.goo.gl/jEa1LeT1FaWD2cyLA"
           />
 
           <EventSlide
